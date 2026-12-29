@@ -4,6 +4,8 @@ Content Ingestion & AI-Automatisering: klanten sturen updates (foto, spraak, tek
 
 ## Flow
 
+![Preview](preview.png)
+
 ```
 Telegram-bericht of bewerkpagina
    └─► FastAPI-motor
